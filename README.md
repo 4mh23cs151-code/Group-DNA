@@ -96,13 +96,13 @@ Project Structure
 
 GroupDNA/
 │
-├── GroupDNA_Sneha.ipynb
+├── GroupDNA_Shubhashree.ipynb
 ├── hostel_bois.txt
 └── README.md
 
 Files Description:
 
-- "GroupDNA_Sneha.ipynb" – Contains the complete Python implementation and analysis.
+- "GroupDNA_Shubhashree.ipynb" – Contains the complete Python implementation and analysis.
 - "hostel_bois.txt" – WhatsApp group chat export used as the input dataset.
 - "README.md" – Project documentation.
 
@@ -123,7 +123,7 @@ How to Run the Project
 Using Google Colab
 
 1. Open Google Colab.
-2. Upload "GroupDNA_Sneha.ipynb".
+2. Upload "GroupDNA_Shubhashree.ipynb".
 3. Upload the WhatsApp chat file "hostel_bois.txt".
 4. Execute the notebook cells sequentially.
 5. View the generated analysis and final report.
